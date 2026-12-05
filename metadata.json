@@ -1,0 +1,6 @@
+{
+  "name": "Seasons Vintage — Find Your Flair",
+  "description": "Curated fashion e-commerce storefront for Seasons Vintage featuring lace bodysuits, seamless shapewear, high-waist tailored shorts, graphic muscle tanks, and tops with direct WhatsApp checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
